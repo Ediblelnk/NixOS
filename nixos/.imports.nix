@@ -21,8 +21,6 @@
     ./modules/vm.nix
     ./modules/wine.nix
     ./modules/zeditor.nix
-
-    ./patches/waybar.nix
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
