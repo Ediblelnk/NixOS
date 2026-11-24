@@ -33,11 +33,24 @@ hl.config({
 
         blur = {
             enabled = false,
+            -- variant = "prism",
+        },
+
+        glow = {
+            enabled = false
+        },
+
+        motion_blur = {
+            enabled = false
+        },
+
+        wobble = {
+            enabled = false
         },
 
         dim_inactive = true,
-        dim_strength = 0.1,
-        dim_special = 0.7,
+        dim_strength = 0.01,
+        dim_special = 0.5,
 
         border_part_of_window = true,
     },

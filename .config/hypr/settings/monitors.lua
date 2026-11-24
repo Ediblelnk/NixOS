@@ -20,5 +20,7 @@ hl.monitor({
     mode = "highres@highrr",
     position = "auto",
     scale = "1",
-    vrr = 2
+    vrr = 2,
+    cm = "hdr",
+    bitdepth = 10
 })

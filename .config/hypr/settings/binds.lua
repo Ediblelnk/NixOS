@@ -33,7 +33,7 @@ hl.bind("CTRL + Print", hl.dsp.exec_cmd("hyprshot -m window"))
 hl.bind("Print", hl.dsp.exec_cmd("hyprshot -m output"))
 
 -- MENU ACTIONS
-hl.bind(mod.. " + SUPER_L", hl.dsp.exec_cmd("pkill " .. Variables.menu .. " || " .. Variables.menu_launcher))
+hl.bind(mod.. " + SUPER_L", hl.dsp.exec_cmd("pkill " .. Variables.menu .. " || " .. Variables.menu_launcher), {release = true})
 hl.bind(mod .. " + SPACE", hl.dsp.exec_cmd("pkill " .. Variables.menu .. " || " .. Variables.menu_window))
 
 -- WORKSPACE ACTIONS

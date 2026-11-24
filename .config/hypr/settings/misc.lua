@@ -16,7 +16,7 @@ hl.config({
         no_hardware_cursors = true,
         inactive_timeout = 60,
         persistent_warps = false,
-        warp_on_change_workspace = true,
+        warp_on_change_workspace = false,
         warp_on_toggle_special = false,
     },
 
