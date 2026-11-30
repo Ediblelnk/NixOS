@@ -88,7 +88,10 @@
     networkmanager
 
     fastfetch
+
     lf
+    file
+    poppler-utils
 
     killall # utility to kill processes
     brightnessctl # control screen brightness
