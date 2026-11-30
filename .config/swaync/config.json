@@ -44,10 +44,14 @@
     }
   },
   "notification-visibility": {
-    "example-name": {
+    "Mute-Spotify": {
       "state": "muted",
       "urgency": "Low",
       "app-name": "Spotify"
+    },
+    "Mute-Blueman": {
+      "state": "transient",
+      "app-name": "blueman"
     }
   },
   "widgets": ["mpris", "volume", "buttons-grid", "title", "notifications"],
