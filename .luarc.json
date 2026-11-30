@@ -1,5 +1,5 @@
 {
   "workspace": {
-    "library": ["~/Repositories/Nixos"]
+    "library": ["/run/current-system/sw/share/hypr/stubs"]
   }
 }

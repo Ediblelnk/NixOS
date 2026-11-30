@@ -117,6 +117,7 @@
   "buffer_font_family": "FiraCode Nerd Font",
   "buffer_line_height": "comfortable",
   "project_panel": {
+    "folder_indicator": "icon",
     "sort_mode": "directories_first",
     "file_icons": true,
     "entry_spacing": "comfortable",
@@ -125,7 +126,6 @@
     "hide_hidden": false,
     "bold_folder_labels": false,
     "git_status": true,
-    "folder_icons": true,
     "auto_fold_dirs": false,
   },
   "auto_update": false,
