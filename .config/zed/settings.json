@@ -35,6 +35,7 @@
     "button": false,
   },
   "git_panel": {
+    "group_by": "status",
     "tree_view": true,
     "button": true,
     "status_style": "icon",

@@ -55,6 +55,7 @@
     mesa
 
     # COMMAND LINE TOOLS
+    devenv
     just
     stow
     git
