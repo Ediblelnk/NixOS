@@ -17,15 +17,6 @@
       system = "x86_64-linux";
     in
     {
-      nixosConfigurations.nixos = lib.nixosSystem {
-        inherit system;
-        specialArgs = { inherit inputs; };
-        modules = [
-          spicetify-nix.nixosModules.default
-          ./nixos/.imports.nix
-          ./nixos/clients/nixos/client.nix
-        ];
-      };
       nixosConfigurations.framework = lib.nixosSystem {
         inherit system;
         specialArgs = { inherit inputs; };
