@@ -22,8 +22,8 @@
         specialArgs = { inherit inputs; };
         modules = [
           spicetify-nix.nixosModules.default
-          ./nixos/.imports.nix
-          ./nixos/clients/framework/client.nix
+          ./base/.imports.nix
+          ./clients/framework/client.nix
         ];
       };
       nixosConfigurations.turmeric = lib.nixosSystem {
@@ -31,8 +31,8 @@
         specialArgs = { inherit inputs; };
         modules = [
           spicetify-nix.nixosModules.default
-          ./nixos/.imports.nix
-          ./nixos/clients/turmeric/client.nix
+          ./base/.imports.nix
+          ./clients/turmeric/client.nix
         ];
       };
     };

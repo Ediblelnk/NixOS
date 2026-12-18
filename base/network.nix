@@ -1,6 +1,6 @@
 { ... }:
 {
-  # THE HOSTNAME IS SET IN nixos/clients/ for each client.
+  # THE HOSTNAME IS SET IN clients/ for each client.
 
   # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
 

@@ -6,5 +6,9 @@
 --ignore=.luarc.json
 --ignore=flake.*
 --ignore=justfile
---ignore=nixos
+--ignore=base
+--ignore=clients
+--ignore=modules
+--ignore=packages
+--ignore=patches
 --ignore=README.md
