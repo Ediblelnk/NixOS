@@ -9,6 +9,9 @@
 {
   "cli_default_open_behavior": "existing_window",
   "agent": {
+    "threads_sidebar": {
+      "position": "right",
+    },
     "dock": "right",
     "favorite_models": [],
     "model_parameters": [],
@@ -102,7 +105,7 @@
     "indent_guides": {
       "show": "always",
     },
-    "dock": "right",
+    "dock": "left",
     "button": true,
     "git_status": true,
   },
@@ -130,6 +133,24 @@
     "auto_fold_dirs": false,
   },
   "auto_update": false,
+  "auto_install_extensions": {
+    "base16": true,
+    "csv": true,
+    "dockerfile": true,
+    "git-firefly": true,
+    "html": true,
+    "java": true,
+    "just": true,
+    "latex": true,
+    "lua": true,
+    "make": true,
+    "material-icon-theme": true,
+    "nix": true,
+    "qml": true,
+    "scss": true,
+    "solidity": true,
+    "toml": true,
+  },
   "base_keymap": "VSCode",
   "show_whitespaces": "trailing",
   "soft_wrap": "editor_width",
