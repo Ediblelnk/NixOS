@@ -1,10 +1,7 @@
 { pkgs, ... }:
 {
-  # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
-  # List packages installed in system profile. To search, run:
-  # $ nix search wget
   environment.systemPackages = with pkgs; [
     neovim
 
@@ -32,20 +29,17 @@
     gnome-calculator
     gnome-system-monitor
     gnome-disk-utility
-    gnome-calendar
     gnome-power-manager
-    gnome-online-accounts-gtk
     gnome-font-viewer
+    gnome-clocks
     evince
 
     # DEVELOPMENT
     github-desktop
     xdg-utils # used with github-desktop
-    vscode
     nixfmt
     libsecret
     pix
-    mdbtools
 
     # X11 libraries
     libx11
