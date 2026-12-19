@@ -4,9 +4,9 @@ Welcome to my NixOS Configuration! This repository is mostly for my own personal
 
 ## Screenshots
 
-![screenshot](.md/screenshot-1.png)
-![screenshot](.md/screenshot-2.png)
-![screenshot](.md/screenshot-3.png)
+![screenshot](markdown/screenshot-1.png)
+![screenshot](markdown/screenshot-2.png)
+![screenshot](markdown/screenshot-3.png)
 
 ## New Installation Notes
 
