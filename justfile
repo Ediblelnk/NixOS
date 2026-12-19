@@ -29,7 +29,7 @@ powerwash:
 
 stow:
     @just notify "stowing files"
-    @stow .
+    @stow links -v -t ~
 
 create:
     @just notify "creating home directories"

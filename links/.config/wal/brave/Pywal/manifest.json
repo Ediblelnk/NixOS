@@ -1,0 +1,36 @@
+    {
+      "manifest_version": 3,
+      "version": "1.0",
+      "name": "Pywal Theme",
+      "theme": {
+        "colors": {
+            "background_tab": [11, 21, 26],
+            "background_tab_inactive": [11, 21, 26],
+            "background_tab_incognito": [11, 21, 26],
+            "background_tab_incognito_inactive": [11, 21, 26],
+            "bookmark_text": [194, 196, 197],
+            "button_background": [11, 21, 26],
+            "frame": [11, 21, 26],
+            "frame_inactive": [11, 21, 26],
+            "frame_incognito": [11, 21, 26],
+            "frame_incognito_inactive": [11, 21, 26],
+            "ntp_background": [11, 21, 26],
+            "ntp_header": [11, 21, 26],
+            "ntp_link": [90, 103, 111],
+            "ntp_text": [194, 196, 197],
+            "omnibox_background": [11, 21, 26],
+            "omnibox_text": [90, 103, 111],
+            "tab_background_text": [90, 103, 111],
+            "tab_background_text_inactive": [90, 103, 111],
+            "tab_background_text_incognito": [90, 103, 111],
+            "tab_background_text_incognito_inactive": [90, 103, 111],
+            "tab_text": [194, 196, 197],
+            "toolbar": [11, 21, 26],
+            "toolbar_button_icon": [194, 196, 197],
+            "toolbar_text": [11, 21, 26]
+        },
+        "properties": {
+          "ntp_background_alignment": "bottom"
+        }
+      }
+    }
