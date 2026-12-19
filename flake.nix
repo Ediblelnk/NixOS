@@ -6,34 +6,31 @@
     spicetify-nix.url = "github:Gerg-L/spicetify-nix";
   };
 
-  outputs =
-    {
-      nixpkgs,
-      spicetify-nix,
-      ...
-    }@inputs:
-    let
-      lib = nixpkgs.lib;
-      system = "x86_64-linux";
-    in
-    {
-      nixosConfigurations.framework = lib.nixosSystem {
-        inherit system;
-        specialArgs = { inherit inputs; };
-        modules = [
-          spicetify-nix.nixosModules.default
-          ./base/.imports.nix
-          ./clients/framework/client.nix
-        ];
-      };
-      nixosConfigurations.turmeric = lib.nixosSystem {
-        inherit system;
-        specialArgs = { inherit inputs; };
-        modules = [
-          spicetify-nix.nixosModules.default
-          ./base/.imports.nix
-          ./clients/turmeric/client.nix
-        ];
-      };
+  outputs = {
+    nixpkgs,
+    spicetify-nix,
+    ...
+  } @ inputs: let
+    lib = nixpkgs.lib;
+    system = "x86_64-linux";
+  in {
+    nixosConfigurations.framework = lib.nixosSystem {
+      inherit system;
+      specialArgs = { inherit inputs; };
+      modules = [
+        spicetify-nix.nixosModules.default
+        ./base/.imports.nix
+        ./clients/framework/client.nix
+      ];
     };
+    nixosConfigurations.turmeric = lib.nixosSystem {
+      inherit system;
+      specialArgs = { inherit inputs; };
+      modules = [
+        spicetify-nix.nixosModules.default
+        ./base/.imports.nix
+        ./clients/turmeric/client.nix
+      ];
+    };
+  };
 }

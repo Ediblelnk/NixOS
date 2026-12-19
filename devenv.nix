@@ -8,6 +8,7 @@
   packages = with pkgs; [
     git
     nil
+    alejandra
   ];
 
   languages.nix.enable = true;

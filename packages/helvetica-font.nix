@@ -1,5 +1,8 @@
-{ stdenvNoCC, fetchzip, ... }:
-
+{
+  stdenvNoCC,
+  fetchzip,
+  ...
+}:
 stdenvNoCC.mkDerivation {
   pname = "helvetica-font";
   version = "0.1.0";

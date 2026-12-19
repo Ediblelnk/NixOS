@@ -1,5 +1,4 @@
-{...}:
-{
+{...}: {
   # Enable the spicetify module
   programs.spicetify = {
     enable = true;

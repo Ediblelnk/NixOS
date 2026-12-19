@@ -1,6 +1,4 @@
-{ pkgs, ... }:
-
-{
+{pkgs, ...}: {
   # Enable the OpenRGB service
   services.hardware.openrgb.enable = true;
 

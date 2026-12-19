@@ -1,5 +1,4 @@
-{ ... }:
-{
+{...}: {
   xdg.mime.defaultApplications = {
     # BROWSER
     "text/html" = "brave-browser.desktop";

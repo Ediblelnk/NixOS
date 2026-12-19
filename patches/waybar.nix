@@ -1,5 +1,4 @@
-{ ... }:
-{
+{...}: {
   # https://github.com/Alexays/Waybar
   #
   # this is because the last release of waybar
@@ -15,7 +14,7 @@
           rev = "c15ec02ede4343592a59eb5c2ff4443c9c045f7c";
           hash = "sha256-mBDWjeeIuFfDZQuBxHu+EpbJ+GMbbSxpRz0WVM2N+ZI=";
         };
-        buildInputs = (old.buildInputs or [ ]) ++ [ prev.modemmanager ];
+        buildInputs = (old.buildInputs or []) ++ [ prev.modemmanager ];
       });
     })
   ];

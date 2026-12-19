@@ -1,5 +1,4 @@
-{ ... }:
-{
+{...}: {
   virtualisation.vmVariant = {
     users.users.tester = {
       isNormalUser = true;

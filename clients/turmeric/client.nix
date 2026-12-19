@@ -1,5 +1,4 @@
-{ ... }:
-{
-  imports = [ ./hardware-configuration.nix ../../modules/nvidia.nix ../../modules/openrgb.nix];
+{...}: {
+  imports = [ ./hardware-configuration.nix ../../modules/nvidia.nix ../../modules/openrgb.nix ];
   networking.hostName = "turmeric";
 }

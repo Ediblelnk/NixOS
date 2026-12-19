@@ -1,5 +1,4 @@
-{ pkgs, ... }:
-{
+{pkgs, ...}: {
   programs.hyprland = {
     enable = true;
     withUWSM = true;
@@ -31,7 +30,7 @@
   services.gnome.gnome-keyring.enable = true;
   security = {
     polkit.enable = true;
-    pam.services.hyprlock = { };
+    pam.services.hyprlock = {};
     pam.services.login.enableGnomeKeyring = true;
   };
 
