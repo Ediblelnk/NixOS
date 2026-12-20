@@ -4,7 +4,7 @@
     enable = true;
     theme = {
       name = "wal";
-      src = ../.config/wal/spicetify/Pywal;
+      src = ../links/.config/wal/spicetify/Pywal;
     };
     colorScheme = "wal";
   };

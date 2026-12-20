@@ -5,7 +5,7 @@
     xwayland.enable = true;
   };
 
-  environment.etc."tuigreet/config.toml".source = ../.config/tuigreet/config.toml;
+  environment.etc."tuigreet/config.toml".source = ../links/.config/tuigreet/config.toml;
 
   services.greetd = {
     enable = true;
