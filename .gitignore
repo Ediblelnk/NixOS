@@ -1,8 +1,8 @@
-.config/wal/brave/Pywal/Cached Theme.pak
-.config/wal/brave/Pywal/manifest.json
-.config/zed/themes/zed.json
-.config/quickshell/.qmlls.ini
-.config/zed/settings_backup.json
+links/.config/wal/brave/Pywal/Cached Theme.pak
+links/.config/wal/brave/Pywal/manifest.json
+links/.config/zed/themes/zed.json
+links/.config/quickshell/.qmlls.ini
+links/.config/zed/settings_backup.json
 
 # Devenv
 .devenv*
