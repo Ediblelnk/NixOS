@@ -22,6 +22,7 @@
       modules = [
         spicetify-nix.nixosModules.default
         ./base/.imports.nix
+        ./modules/.imports.nix
         ./clients/framework/client.nix
       ];
     };
@@ -32,6 +33,7 @@
         spicetify-nix.nixosModules.default
         nix-flatpak.nixosModules.nix-flatpak
         ./base/.imports.nix
+        ./modules/.imports.nix
         ./clients/turmeric/client.nix
       ];
     };

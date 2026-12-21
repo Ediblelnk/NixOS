@@ -13,13 +13,6 @@
     ./printing.nix
     ./time.nix
     ./users.nix
-
-    ../modules/docker.nix
-    ../modules/spicetify.nix
-    ../modules/steam.nix
-    ../modules/vm.nix
-    ../modules/wine.nix
-    ../modules/zeditor.nix
   ];
 
   # Some programs need SUID wrappers, can be configured further or are
